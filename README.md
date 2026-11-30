@@ -2,7 +2,7 @@
 
 App que conecta quem precisa de um serviço pontual (**Empregador**) a prestadores próximos (**Prestador**). O Empregador publica a demanda, os prestadores compatíveis se candidatam, os dois conversam no chat e o Empregador escolhe um. Só o escolhido recebe telefone e endereço. O pagamento do serviço é feito fora da plataforma; o único produto pago é a assinatura **GOLD**, que tira o limite de 4 escolhas por mês do Prestador.
 
-Projeto da Escola de TI · Situação em **19/11/2026** · Sprint 7 em andamento (termina em 21/11)
+Projeto da Escola de TI 
 
 ## Repositórios e ambientes
 
@@ -69,8 +69,8 @@ A API e o banco são serverless e dormem depois de ~10 min sem uso. Por isso a p
 | 3 | 01/09 – 14/09 | Repositórios, diagrama de casos de uso, agente de validação de código | Concluída |
 | 4 | 15/09 – 11/10 | Arquitetura (ADR-0001), Railway, protótipo, diagramas de classes e de atividade | Concluída |
 | 5 | 12/10 – 25/10 | Login e sessão, cadastro no app, senhas, preferências, perfis de Empregador e Prestador, foto | Concluída |
-| 6 | 26/10 – 08/11 | Ciclo principal: anúncio, mural, candidatura, chat, escolha, execução, validação e avaliação | Concluída (18 cards; os demais passaram para a Sprint 7) |
-| 7 | 09/11 – 21/11 | Fim do ciclo principal, cancelamentos, reagendamento, rotinas automáticas, notificações, GOLD, moderação e área do admin, remoção do SMS (requisitos v1.4), deploy de produção e Play Store | Em andamento |
+| 6 | 26/10 – 08/11 | Ciclo principal: anúncio, mural, candidatura, chat, escolha, execução, validação e avaliação | Concluída |
+| 7 | 09/11 – 21/11 | Fim do ciclo principal, cancelamentos, reagendamento, rotinas automáticas, notificações, GOLD, moderação e área do admin, remoção do SMS (requisitos v1.4), deploy de produção e Play Store | Concluída |
 
 ## Equipe
 
