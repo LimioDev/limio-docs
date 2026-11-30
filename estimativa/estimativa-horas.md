@@ -8,11 +8,12 @@
 | Indicador | Valor |
 | --- | ---: |
 | Total estimado do produto (MVP) | **1.047 h** |
-| **Horas lançadas no Clockify pelo time até 19/11** | **838,62 h** |
-| · em cards do backlog | 654,03 h (62,5% do estimado) |
+| **Horas lançadas no Clockify pelo time até 30/11** | **936,28 h** |
+| · em cards do backlog (até 30/11) | 739,22 h (70,6% do estimado) |
+| · em cards do backlog, na tabela card a card (até 19/11) | 654,03 h |
 | · sem card | 12,91 h |
-| · cerimônias: plannings, retrospectives e reviews | 120 h (24 h por integrante) |
-| · dailies | 51,68 h (10,34 h por integrante) |
+| · cerimônias: plannings, retrospectives e reviews | 132,5 h (26,5 h por integrante) |
+| · dailies | 51,65 h (10,33 h por integrante) |
 | Saldo (estimado − trabalhado, todos os cards) | 479,15 h |
 | Saldo só dos cards ainda não concluídos | 238,02 h |
 | Cards | 122 (90 concluídos) |
@@ -41,7 +42,7 @@
 
 ### De onde vêm as horas
 
-As horas foram medidas pelo Clockify, o cronômetro que cada integrante usa ao trabalhar em um card. Até 27/10 esta estimativa usava os lançamentos manuais do Jira, que tinham lançamentos repetidos e horas no card errado; por isso a fonte passou a ser o Clockify. Os relatórios de cada integrante foram copiados em 19/11.
+As horas foram medidas pelo Clockify, o cronômetro que cada integrante usa ao trabalhar em um card. Até 27/10 esta estimativa usava os lançamentos manuais do Jira, que tinham lançamentos repetidos e horas no card errado; por isso a fonte passou a ser o Clockify. Os relatórios de cada integrante foram copiados em 19/11 e de novo em 30/11 (Andrey, Gabriel e Kauê card a card; Victor e Augusto pelo total).
 
 - **Andrey:** usou dois workspaces no Clockify ("kaueamaral96.atlassian.net" e "LIMIO"). As horas dele juntam os dois, contando uma vez só as entradas repetidas entre eles.
 - **Augusto:** o relatório dele traz só o total de cada dia, sem a duração de cada lançamento. As horas por card foram estimadas descontando do total do dia a daily e as cerimônias e dividindo o restante igualmente entre os lançamentos do dia. Lançamentos sem card e sem descrição ficaram como "sem card" (12,91 h). As horas de outro projeto (UniDB1) foram excluídas; nos dias em que elas se misturam com o LIMIO (10, 11 e 13/11), o total do dia foi dividido igualmente entre os lançamentos. Por isso as horas do Augusto em cards antigos podem diferir da versão de 08/11.
@@ -64,11 +65,14 @@ Plannings, retrospectives, reviews e dailies não têm card no Jira. O time lan�
 | 26/10/2026 | 19:00–21:30 | Retrospective e Review – Sprint 5 | 2,5 |
 | 09/11/2026 | 19:00–21:30 | Retrospective e Review – Sprint 6 | 2,5 |
 | 09/11/2026 | 21:30–23:00 | Planning – Sprint 7 | 1,5 |
-| | | **Total** | **24** |
+| 21/11/2026 | 19:00–21:30 | Retrospective e Review – Sprint 7 | 2,5 |
+| | | **Total** | **26,5** |
 
-**Dailies:** 10 minutos, às 12:00, toda terça, quarta, quinta e domingo. De 05/08 a 19/11 foram 62 dailies, ou 10,34 h por integrante.
+**Dailies:** 10 minutos, às 12:00, toda terça, quarta, quinta e domingo. De 05/08 a 19/11 foram 62 dailies, ou 10,33 h por integrante. Entre 20 e 21/11 não houve dia de daily.
 
-**Total:** 34,34 h por integrante, 171,68 h do time. A cerimônia de 09/11 e as dailies a partir de 08/11 estão incluídas como lançadas; o time vai registrá-las no Clockify.
+**Total:** 36,83 h por integrante, 184,15 h do time. Os lançamentos de cerimônias e dailies no Clockify param no começo de novembro para a maioria; por isso essas horas seguem o calendário acima para todos, e não o que foi lançado.
+
+**Folga de contingência:** A Sprint 7 estava prevista para terminar em 21/11; o time usou a folga de contingência e seguiu fechando cards até 26/11 (último lançamento no Clockify). Essas horas entram no total por pessoa, mas a tabela card a card continua com os dados de 19/11.
 
 Essas horas não fazem parte da estimativa de 1.047 h, que cobre só os cards do backlog. Por isso elas aparecem no total trabalhado, mas não mudam o saldo nem a faixa ±30% de nenhum card.
 
@@ -84,16 +88,18 @@ Essas horas não fazem parte da estimativa de 1.047 h, que cobre só os cards do
 
 ## Horas por pessoa
 
-Soma do Clockify de cada integrante até 19/11. Detalhe card a card em [`horas-por-pessoa.csv`](horas-por-pessoa.csv).
+Soma do Clockify de cada integrante até 30/11, com a folga de contingência da Sprint 7. Detalhe card a card em [`horas-por-pessoa.csv`](horas-por-pessoa.csv).
 
 | Pessoa | Cards com horas | Em cards (h) | Sem card (h) | Cerimônias e dailies (h) | Total (h) | % do total |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| Augusto Ogawa | 28 | 144,87 | 12,91 | 34,33 | 192,11 | 22,9% |
-| Victor Hugo Rodrigues de Oliveira | 28 | 137,04 | 0 | 34,34 | 171,37 | 20,4% |
-| Kauê (kaueamaral96) | 39 | 133,52 | 0 | 34,34 | 167,86 | 20,0% |
-| Andrey (andreyindras) | 20 | 122,86 | 0 | 34,34 | 157,2 | 18,7% |
-| Gabriel Sena | 22 | 115,75 | 0 | 34,34 | 150,08 | 17,9% |
-| **Total** | | **654,03** | **12,91** | **171,68** | **838,62** | 100% |
+| Augusto Ogawa | 28¹ | 150,26 | 12,91 | 36,83 | 200,00 | 21,4% |
+| Andrey (andreyindras) | 22 | 160,97 | 0 | 36,83 | 197,80 | 21,1% |
+| Victor Hugo Rodrigues de Oliveira | 28¹ | 150,17 | 0 | 36,83 | 187,00 | 20,0% |
+| Gabriel Sena | 23 | 141,71 | 0 | 36,83 | 178,54 | 19,1% |
+| Kauê (kaueamaral96) | 42 | 136,11 | 0 | 36,83 | 172,94 | 18,5% |
+| **Total** | | **739,22** | **12,91** | **184,15** | **936,28** | 100% |
+
+¹ Victor e Augusto informaram o total até 30/11, já com cerimônias. As horas deles depois de 19/11 aparecem no CSV como "Cards após 19/11 (total informado, sem detalhe por card)", e a contagem de cards é a de 19/11.
 
 As horas do Augusto são estimadas a partir do total de cada dia (veja [De onde vêm as horas](#de-onde-vêm-as-horas)).
 

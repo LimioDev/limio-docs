@@ -12,15 +12,17 @@ andreyindras;ETI-61;5,87
 andreyindras;ETI-66;8,06
 andreyindras;ETI-67;7,4
 andreyindras;ETI-69;6,69
-andreyindras;ETI-71;0,33
+andreyindras;ETI-71;10,82
 andreyindras;ETI-73;8,22
 andreyindras;ETI-90;6,67
 andreyindras;ETI-94;9,71
-andreyindras;ETI-96;6,36
-andreyindras;ETI-103;6,6
+andreyindras;ETI-96;10,07
+andreyindras;ETI-98;9,92
+andreyindras;ETI-99;12,67
+andreyindras;ETI-103;7,91
 andreyindras;ETI-109;1,05
-andreyindras;Cerimônias (sem card);24
-andreyindras;Dailies (sem card);10,34
+andreyindras;Cerimônias (sem card);26,5
+andreyindras;Dailies (sem card);10,33
 Augusto Ogawa;ETI-4;1,93
 Augusto Ogawa;ETI-7;3,45
 Augusto Ogawa;ETI-10;7,75
@@ -50,7 +52,8 @@ Augusto Ogawa;ETI-123;10,07
 Augusto Ogawa;ETI-124;16,86
 Augusto Ogawa;ETI-134;2,62
 Augusto Ogawa;(sem card);12,91
-Augusto Ogawa;Cerimônias (sem card);24
+Augusto Ogawa;Cards após 19/11 (total informado, sem detalhe por card);5,39
+Augusto Ogawa;Cerimônias (sem card);26,5
 Augusto Ogawa;Dailies (sem card);10,33
 Gabriel Sena;ETI-7;2,5
 Gabriel Sena;ETI-9;8,93
@@ -64,18 +67,19 @@ Gabriel Sena;ETI-56;3,77
 Gabriel Sena;ETI-59;9,66
 Gabriel Sena;ETI-65;11,33
 Gabriel Sena;ETI-79;3,97
+Gabriel Sena;ETI-85;2
 Gabriel Sena;ETI-88;6,39
 Gabriel Sena;ETI-101;9,92
 Gabriel Sena;ETI-107;3,21
 Gabriel Sena;ETI-110;7,98
 Gabriel Sena;ETI-112;6,37
-Gabriel Sena;ETI-114;2,15
-Gabriel Sena;ETI-116;2,59
-Gabriel Sena;ETI-117;6,85
+Gabriel Sena;ETI-114;7,45
+Gabriel Sena;ETI-116;5,25
+Gabriel Sena;ETI-117;22,83
 Gabriel Sena;ETI-136;0,49
 Gabriel Sena;ETI-138;0,34
-Gabriel Sena;Cerimônias (sem card);24
-Gabriel Sena;Dailies (sem card);10,34
+Gabriel Sena;Cerimônias (sem card);26,5
+Gabriel Sena;Dailies (sem card);10,33
 kaueamaral96;ETI-3;3
 kaueamaral96;ETI-7;3,05
 kaueamaral96;ETI-8;6,07
@@ -99,6 +103,7 @@ kaueamaral96;ETI-62;0,2
 kaueamaral96;ETI-64;5,31
 kaueamaral96;ETI-68;4,95
 kaueamaral96;ETI-70;4,62
+kaueamaral96;ETI-72;0,14
 kaueamaral96;ETI-74;1,58
 kaueamaral96;ETI-76;0,41
 kaueamaral96;ETI-78;1,99
@@ -106,17 +111,19 @@ kaueamaral96;ETI-80;0,22
 kaueamaral96;ETI-87;1,33
 kaueamaral96;ETI-89;8,88
 kaueamaral96;ETI-93;0,45
+kaueamaral96;ETI-97;0,12
+kaueamaral96;ETI-100;1,22
 kaueamaral96;ETI-102;0,46
 kaueamaral96;ETI-104;2,42
 kaueamaral96;ETI-106;9,78
 kaueamaral96;ETI-108;2,23
 kaueamaral96;ETI-111;7,84
 kaueamaral96;ETI-113;3,97
-kaueamaral96;ETI-115;2,39
-kaueamaral96;ETI-118;5,27
+kaueamaral96;ETI-115;2,93
+kaueamaral96;ETI-118;5,84
 kaueamaral96;ETI-135;0,62
-kaueamaral96;Cerimônias (sem card);24
-kaueamaral96;Dailies (sem card);10,34
+kaueamaral96;Cerimônias (sem card);26,5
+kaueamaral96;Dailies (sem card);10,33
 Victor Hugo Rodrigues de Oliveira;ETI-2;3
 Victor Hugo Rodrigues de Oliveira;ETI-7;2,08
 Victor Hugo Rodrigues de Oliveira;ETI-8;9,69
@@ -145,5 +152,6 @@ Victor Hugo Rodrigues de Oliveira;ETI-87;4,16
 Victor Hugo Rodrigues de Oliveira;ETI-91;5,18
 Victor Hugo Rodrigues de Oliveira;ETI-93;4,02
 Victor Hugo Rodrigues de Oliveira;ETI-102;2,96
-Victor Hugo Rodrigues de Oliveira;Cerimônias (sem card);24
-Victor Hugo Rodrigues de Oliveira;Dailies (sem card);10,34
+Victor Hugo Rodrigues de Oliveira;Cards após 19/11 (total informado, sem detalhe por card);13,13
+Victor Hugo Rodrigues de Oliveira;Cerimônias (sem card);26,5
+Victor Hugo Rodrigues de Oliveira;Dailies (sem card);10,33

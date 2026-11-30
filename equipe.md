@@ -1,6 +1,6 @@
 # Equipe — LIMIO
 
-> Cards, status e responsáveis do Jira (projeto ETI) em **19/11/2026**. Horas por pessoa medidas pelo **Clockify** de cada integrante até **19/11/2026**, com cerimônias e dailies: o time soma 838,62 h. Cerimônias e decisões completas na página [Gestão de Equipe](https://kaueamaral96.atlassian.net/wiki/spaces/~71202081061b4b9b5c4bbea63b29ec57d232c6/pages/2981889) do Confluence.
+> Cards, status e responsáveis do Jira (projeto ETI) em **19/11/2026**. Horas por pessoa medidas pelo **Clockify** de cada integrante até **30/11/2026**, com cerimônias e dailies: o time soma **936,28 h**. A Sprint 7 estava prevista para terminar em 21/11; o time usou a folga de contingência e seguiu fechando cards até 26/11 (último lançamento no Clockify). Cerimônias e decisões completas na página [Gestão de Equipe](https://kaueamaral96.atlassian.net/wiki/spaces/~71202081061b4b9b5c4bbea63b29ec57d232c6/pages/2981889) do Confluence.
 
 ## Integrantes e papéis
 
@@ -29,18 +29,18 @@ A composição oficial do time não muda até o fim do período letivo. As funç
 
 ## Horas por pessoa
 
-Soma do Clockify de cada integrante até 19/11: horas nos cards, lançamentos sem card e horas de cerimônias e dailies. Detalhe card a card em [`estimativa/horas-por-pessoa.csv`](estimativa/horas-por-pessoa.csv).
+Soma do Clockify de cada integrante até 30/11, incluindo os cards fechados na folga de contingência depois do fim previsto da Sprint 7 (21/11): horas nos cards, lançamentos sem card e horas de cerimônias e dailies. Detalhe card a card em [`estimativa/horas-por-pessoa.csv`](estimativa/horas-por-pessoa.csv).
 
 | Integrante | Cards com horas | Em cards | Sem card | Cerimônias e dailies | Total | % do total |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| Augusto | 28 | 144,87 h | 12,91 h | 34,33 h | 192,11 h | 22,9% |
-| Victor | 28 | 137,04 h | 0 h | 34,34 h | 171,37 h | 20,4% |
-| Kauê | 39 | 133,52 h | 0 h | 34,34 h | 167,86 h | 20,0% |
-| Andrey | 20 | 122,86 h | 0 h | 34,34 h | 157,2 h | 18,7% |
-| Gabriel | 22 | 115,75 h | 0 h | 34,34 h | 150,08 h | 17,9% |
-| **Total** | | **654,03 h** | **12,91 h** | **171,68 h** | **838,62 h** | 100% |
+| Augusto | 28¹ | 150,26 h | 12,91 h | 36,83 h | 200,00 h | 21,4% |
+| Andrey | 22 | 160,97 h | 0 h | 36,83 h | 197,80 h | 21,1% |
+| Victor | 28¹ | 150,17 h | 0 h | 36,83 h | 187,00 h | 20,0% |
+| Gabriel | 23 | 141,71 h | 0 h | 36,83 h | 178,54 h | 19,1% |
+| Kauê | 42 | 136,11 h | 0 h | 36,83 h | 172,94 h | 18,5% |
+| **Total** | | **739,22 h** | **12,91 h** | **184,15 h** | **936,28 h** | 100% |
 
-> O Andrey usou dois workspaces no Clockify; as horas dele juntam os dois, contando uma vez só as entradas repetidas. O relatório do Augusto traz só o total de cada dia: as horas dele por card foram estimadas dividindo o dia entre os lançamentos, e as horas de outro projeto (UniDB1) foram excluídas. A cerimônia de 09/11 e as dailies a partir de 08/11 estão incluídas como lançadas. Detalhes em [`estimativa/estimativa-horas.md`](estimativa/estimativa-horas.md).
+> O Andrey usou dois workspaces no Clockify; as horas dele juntam os dois, contando uma vez só as entradas repetidas. O relatório do Augusto traz só o total de cada dia: as horas dele por card foram estimadas dividindo o dia entre os lançamentos, e as horas de outro projeto (UniDB1) foram excluídas. ¹ Victor e Augusto informaram o total até 30/11, já com cerimônias; as horas depois de 19/11 entram como "cards após 19/11", sem o detalhe por card, e a contagem de cards é a de 19/11. Andrey, Gabriel e Kauê vêm card a card do Clockify. Cerimônias e dailies seguem o calendário do time para todos (36,83 h por integrante), mesmo quando não foram lançadas no Clockify. Detalhes em [`estimativa/estimativa-horas.md`](estimativa/estimativa-horas.md).
 
 ## O que cada um entregou
 
@@ -77,7 +77,7 @@ Cards em que a pessoa é a responsável no Jira, por situação. A lista complet
 - [ETI-115](https://kaueamaral96.atlassian.net/browse/ETI-115) [moderacao] [FRONT-END] Tela "Abrir denúncia" — EM PROGRESSO
 - [ETI-118](https://kaueamaral96.atlassian.net/browse/ETI-118) [administracao] [FRONT-END] Área do admin: fila de denúncias, análise, sanção e dashboard — EM PROGRESSO
 
-**Onde trabalhou mais horas (até 19/11):** ETI-20 (24,82 h); ETI-106 (9,78 h); ETI-89 (8,88 h); ETI-111 (7,84 h); ETI-39 (7,46 h)
+**Onde trabalhou mais horas (Clockify até 19/11):** ETI-20 (24,82 h); ETI-106 (9,78 h); ETI-89 (8,88 h); ETI-111 (7,84 h); ETI-39 (7,46 h)
 
 ### Augusto — Backend e Tech Lead
 
@@ -124,7 +124,7 @@ Cards em que a pessoa é a responsável no Jira, por situação. A lista complet
 - [ETI-126](https://kaueamaral96.atlassian.net/browse/ETI-126) [DOCS] Emenda ao ADR-0001: convenção de pastas por módulo (v2)
 - [ETI-127](https://kaueamaral96.atlassian.net/browse/ETI-127) [DEBT] Aplicar convenção de pastas — entidade, repository/, modelos/
 
-**Onde trabalhou mais horas (até 19/11):** ETI-124 (16,86 h); ETI-123 (10,07 h); ETI-37 (8,71 h); ETI-47 (7,84 h); ETI-10 (7,75 h)
+**Onde trabalhou mais horas (Clockify até 19/11):** ETI-124 (16,86 h); ETI-123 (10,07 h); ETI-37 (8,71 h); ETI-47 (7,84 h); ETI-10 (7,75 h)
 
 ### Andrey — Backend
 
@@ -157,7 +157,7 @@ Cards em que a pessoa é a responsável no Jira, por situação. A lista complet
 - [ETI-71](https://kaueamaral96.atlassian.net/browse/ETI-71) [anuncio] [BACK-END] Consultar histórico de anúncios e serviços com filtros
 - [ETI-98](https://kaueamaral96.atlassian.net/browse/ETI-98) [anuncio] [BACK-END] Rotina de conclusão automática por silêncio
 
-**Onde trabalhou mais horas (até 19/11):** ETI-18 (12,72 h); ETI-50 (12,26 h); ETI-48 (10,71 h); ETI-94 (9,71 h); ETI-34 (8,95 h)
+**Onde trabalhou mais horas (Clockify até 19/11):** ETI-18 (12,72 h); ETI-50 (12,26 h); ETI-48 (10,71 h); ETI-94 (9,71 h); ETI-34 (8,95 h)
 
 ### Gabriel — Backend
 
@@ -189,7 +189,7 @@ Cards em que a pessoa é a responsável no Jira, por situação. A lista complet
 - [ETI-116](https://kaueamaral96.atlassian.net/browse/ETI-116) [moderacao] [BACK-END] Admin analisar denúncia e aplicar sanção — EM PROGRESSO
 - [ETI-117](https://kaueamaral96.atlassian.net/browse/ETI-117) [administracao] [BACK-END] Dashboard administrativo com os números da operação — EM PROGRESSO
 
-**Onde trabalhou mais horas (até 19/11):** ETI-65 (11,33 h); ETI-101 (9,92 h); ETI-59 (9,66 h); ETI-9 (8,93 h); ETI-110 (7,98 h)
+**Onde trabalhou mais horas (Clockify até 19/11):** ETI-65 (11,33 h); ETI-101 (9,92 h); ETI-59 (9,66 h); ETI-9 (8,93 h); ETI-110 (7,98 h)
 
 ### Victor — Frontend
 
@@ -225,7 +225,7 @@ Cards em que a pessoa é a responsável no Jira, por situação. A lista complet
 - [ETI-97](https://kaueamaral96.atlassian.net/browse/ETI-97) [anuncio] [FRONT-END] Confirmação "Cancelar este serviço?" (Prestador)
 - [ETI-100](https://kaueamaral96.atlassian.net/browse/ETI-100) [anuncio] [FRONT-END] Telas "Propor reagendamento" e "Proposta recebida"
 
-**Onde trabalhou mais horas (até 19/11):** ETI-20 (42,62 h); ETI-17 (11,18 h); ETI-8 (9,69 h); ETI-82 (5,74 h); ETI-40 (5,43 h)
+**Onde trabalhou mais horas (Clockify até 19/11):** ETI-20 (42,62 h); ETI-17 (11,18 h); ETI-8 (9,69 h); ETI-82 (5,74 h); ETI-40 (5,43 h)
 
 ### Cards sem responsável
 
@@ -246,4 +246,4 @@ Cards em que a pessoa é a responsável no Jira, por situação. A lista complet
 
 Todos os cinco integrantes estiveram presentes em todas as cerimônias registradas.
 
-**Horas no Clockify:** cada fim de sprint teve a Retrospective e Review (2,5 h) seguida da Planning da sprint seguinte (1,5 h). Somando a Planning da Sprint Inicial, são 24 h por integrante até a Planning da Sprint 7 (09/11). As dailies, de 10 minutos às 12:00 toda terça, quarta, quinta e domingo, somam 10,33 h por integrante até 19/11 (62 dailies). A Retrospective & Review da Sprint 7 será em 21/11. Datas e horários em [`estimativa/estimativa-horas.md`](estimativa/estimativa-horas.md#cerimônias-e-dailies).
+**Horas no Clockify:** cada fim de sprint teve a Retrospective e Review (2,5 h) seguida da Planning da sprint seguinte (1,5 h). Somando a Planning da Sprint Inicial, são 24 h por integrante até a Planning da Sprint 7 (09/11). As dailies, de 10 minutos às 12:00 toda terça, quarta, quinta e domingo, somam 10,33 h por integrante até 19/11 (62 dailies). A Retrospective & Review da Sprint 7 (2,5 h) fecha o total em 26,5 h de cerimônias por integrante. A Sprint 7 estava prevista para terminar em 21/11; o time usou a folga de contingência e seguiu fechando cards até 26/11 (último lançamento no Clockify). Datas e horários em [`estimativa/estimativa-horas.md`](estimativa/estimativa-horas.md#cerimônias-e-dailies).

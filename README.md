@@ -24,7 +24,7 @@ A API e o banco são serverless e dormem depois de ~10 min sem uso. Por isso a p
 
 | Item pedido | Onde está | Resumo |
 | --- | --- | --- |
-| Estimativa de horas do produto | [`estimativa/`](estimativa/) | **1.047 h** estimadas para os 122 cards do MVP; **838,62 h** lançadas no Clockify até 19/11, com o detalhe card a card. Em [CSV](estimativa/estimativa-horas.csv) e em [Markdown](estimativa/estimativa-horas.md). |
+| Estimativa de horas do produto | [`estimativa/`](estimativa/) | **1.047 h** estimadas para os 122 cards do MVP; **936,28 h** lançadas no Clockify até 30/11 (Sprint 7 fechada com a folga de contingência), com o detalhe card a card. Em [CSV](estimativa/estimativa-horas.csv) e em [Markdown](estimativa/estimativa-horas.md). |
 | Artefatos | [`artefatos/`](artefatos/) | Requisitos (v1.4), casos de uso, diagrama de classes, DER, 13 diagramas de atividade e backlog de user stories. |
 | Design | [`design/`](design/) | Fundamentos visuais, mapa das telas e as 90 telas do protótipo (exportação de 27/10), separadas por módulo. |
 | System design | [`system-design/`](system-design/system-design.md) | Arquitetura, módulos, fluxos, dados, segurança, infraestrutura e as 3 ADRs. |
